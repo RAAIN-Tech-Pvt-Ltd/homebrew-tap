@@ -1,4 +1,4 @@
-class Onecrew < Formula
+class OnecrewosCli < Formula
   desc "Keep every coding agent and repository on track"
   homepage "https://onecrewos.com"
   version "0.1.1"
