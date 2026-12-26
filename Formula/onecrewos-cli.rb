@@ -1,28 +1,28 @@
 class OnecrewosCli < Formula
   desc "Keep every coding agent and repository on track"
   homepage "https://onecrewos.com"
-  version "0.1.2"
+  version "0.1.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.2/onecrewos-cli-0.1.2-darwin-arm64.tar.gz"
-      sha256 "7b486e252bcd5144c440212a3b10fab3ce769346af1a1f0ee72f71c3891e576c"
+      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-darwin-arm64.tar.gz"
+      sha256 "bde11db39eec7c03c27e66deef72917e162c45f9636d68825eb3366c0f4b3ffb"
     end
     on_intel do
-      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.2/onecrewos-cli-0.1.2-darwin-x64.tar.gz"
-      sha256 "9d26261bba4623069d5daaacaa60026155bb4830927facfff6270b0783cc3a17"
+      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-darwin-x64.tar.gz"
+      sha256 "23e632107d653c248bdce1181532571ba7f42c64705abc2639a567d009059791"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.2/onecrewos-cli-0.1.2-linux-arm64.tar.gz"
-      sha256 "dff3c1771e08e3aa54810990040e90b46120f75b6e22b1f554f1eadfd08f24c7"
+      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-linux-arm64.tar.gz"
+      sha256 "2d42055c350df1b07c7e51e1c409d091dc6470cbf09f4bd94c78105ecda119a8"
     end
     on_intel do
-      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.2/onecrewos-cli-0.1.2-linux-x64.tar.gz"
-      sha256 "b248da0bba0af8f4dc1acdffa7416316404e133c3cbf4cae8104d13dcc9ddf6d"
+      url "https://github.com/RAAIN-Tech-Pvt-Ltd/one-crew-os/releases/download/v0.1.3/onecrewos-cli-0.1.3-linux-x64.tar.gz"
+      sha256 "3471494209fd2eda529f2b75b075ba40e2cdee05efd9bae6f2a8f80f54fa136e"
     end
   end
 
